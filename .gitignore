@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Heavy regenerable render staging caches (final deliverables live in 04_output/)
+Project_AI/03_process/staging/**/*.mp4
+Project_AI/03_process/staging/**/*.wav
+Project_AI/03_process/staging/**/*.mp3
+Project_AI/03_process/staging/**/*.prep.jpg
+Project_AI/03_process/staging/**/overlay_*.png
+Project_AI/03_process/staging/**/sub_*.png
+Project_AI/03_process/staging/**/slide_*_ov.png
+Project_AI/03_process/staging/**/freeze_*.png
+Project_AI/03_process/staging/**/last_frame.jpg
+Project_AI/03_process/staging/**/concat*.txt
+
+# OS / Editor temp
+Thumbs.db
+.DS_Store

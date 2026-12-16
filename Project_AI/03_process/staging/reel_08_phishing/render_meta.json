@@ -1,0 +1,33 @@
+{
+  "output": "d:\\Github\\PADE-saas\\Project_AI\\04_output\\01_for_review\\reels\\reel_08_phishing_check.mp4",
+  "status": "01_for_review",
+  "narrator": "Bima (id-ID-ArdiNeural)",
+  "total_duration": 45.93,
+  "scenes": [
+    {
+      "scene": 1,
+      "vo_dur": 6.05,
+      "scene_dur": 6.85
+    },
+    {
+      "scene": 2,
+      "vo_dur": 10.99,
+      "scene_dur": 11.79
+    },
+    {
+      "scene": 3,
+      "vo_dur": 8.14,
+      "scene_dur": 8.94
+    },
+    {
+      "scene": 4,
+      "vo_dur": 8.54,
+      "scene_dur": 9.34
+    },
+    {
+      "scene": 5,
+      "vo_dur": 8.21,
+      "scene_dur": 9.01
+    }
+  ]
+}
