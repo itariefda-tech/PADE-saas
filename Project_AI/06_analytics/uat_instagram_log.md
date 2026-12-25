@@ -23,6 +23,7 @@ Referensi rencana pengujian: [readme02.md](../../readme02.md)
 | Batch 1 | Reels #8 (Panduan, ~46s) | *Tahukah kamu, cara cek link phishing & fake CAPTCHA dalam 5 detik?* | `04_output/02_published/reels/reel_08_phishing_check.mp4` | Dipublish (Arsip `02_published`) | — | — | — | Narator AI pria **Bima** (`id-ID-ArdiNeural`) + visual *Cyber Guard* + overlay biru 40% |
 | Batch 1 | Reels #9 (Informatif/Panduan, ~30s) | *Tahukah kamu, cara cek biang kerok laptop lemot dalam 15 detik?* | *(Siap produksi — lihat `03_process/briefs/reels_08_09_atm_brief.md`)* | Brief ATM selesai (Mode A) | — | — | — | Seri Tips Windows #2 + hidden bonus di caption |
 | Eksperimen | Reels Touring (27s) | *Filosofi Mie Instan di Kebun Teh (Opening vlog + freeze frame biru)* | `04_output/02_published/reels/reel_touring_motivasi_mie_instan.mp4` | Dipublish (Arsip `02_published`) | — | — | — | Video `touring-motor.mp4` (10s) + freeze frame blue overlay 3 slide narasi + musik travel lo-fi |
+| Eksperimen | Reels Usia 40+ (~21.5s) | *Untuk Kamu yang Merasa Terlambat... (Tonton sampai elang mendarat)* | `04_output/02_published/reels/reel_touring_usia_40_plus.mp4` | Dipublish (25 Des 2026) | — | — | — | Lokasi `Puncak, Bogor`, AI label ON, Share to FB Public (`711/2200` char) |
 | Batch 1 | Carousel (4:5) | *(Menyusul — checklist teknis IT)* | — | Belum diproduksi | — | — | — | Target memancing *Save* |
 
 ---
